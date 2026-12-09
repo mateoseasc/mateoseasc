@@ -401,8 +401,8 @@
 <rect x="612" y="60" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.19" stroke="#c9d1d9" stroke-width="0.5" />
 <rect x="612" y="72" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.36" stroke="#c9d1d9" stroke-width="0.5" />
 <rect x="612" y="0" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.59" stroke="#c9d1d9" stroke-width="0.5" />
-<rect x="612" y="12" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.10" stroke="#c9d1d9" stroke-width="0.5" />
-<rect x="624" y="24" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.10" stroke="#c9d1d9" stroke-width="0.5" />
+<rect x="612" y="12" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.74" stroke="#c9d1d9" stroke-width="0.5" />
+<rect x="624" y="24" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.40" stroke="#c9d1d9" stroke-width="0.5" />
 
         <text x="491" y="98" font-size="10" fill="#c9d1d9" font-family="Calibri">Less</text>
         <rect x="521" y="90" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.1"/>
@@ -418,19 +418,19 @@
         <text font-family="Calibri" x="132.5" y="22.5" font-size="12" text-anchor="middle" fill="#c9d1d9" font-weight="bold">I mostly code in Python</text>
       <text font-family="Calibri" x="67" y="55.5" font-size="10" text-anchor="end" fill="#c9d1d9">Python</text>
 <rect x="75" y="46.5" width="115" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="196" y="55.5" font-size="9" fill="#c9d1d9">127:21    |    45.9%</text>
+<text font-family="Calibri" x="196" y="55.5" font-size="9" fill="#c9d1d9">131:45    |    46.8%</text>
 <text font-family="Calibri" x="67" y="79.5" font-size="10" text-anchor="end" fill="#c9d1d9">TypeScript</text>
-<rect x="75" y="70.5" width="85.30186040974252" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="166.30186040974252" y="79.5" font-size="9" fill="#c9d1d9">94:27    |    34.1%</text>
+<rect x="75" y="70.5" width="82.45413650768711" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="163.4541365076871" y="79.5" font-size="9" fill="#c9d1d9">94:27    |    33.5%</text>
 <text font-family="Calibri" x="67" y="103.5" font-size="10" text-anchor="end" fill="#c9d1d9">Other</text>
-<rect x="75" y="94.5" width="27.89189893528953" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="108.89189893528953" y="103.5" font-size="9" fill="#c9d1d9">30:53    |    11.1%</text>
+<rect x="75" y="94.5" width="26.97727569633145" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="107.97727569633145" y="103.5" font-size="9" fill="#c9d1d9">30:54    |    11.0%</text>
 <text font-family="Calibri" x="67" y="127.5" font-size="10" text-anchor="end" fill="#c9d1d9">Markdown</text>
-<rect x="75" y="118.5" width="16.98256229313763" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="97.98256229313763" y="127.5" font-size="9" fill="#c9d1d9">18:48    |    6.8%</text>
+<rect x="75" y="118.5" width="16.415615120731182" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="97.41561512073119" y="127.5" font-size="9" fill="#c9d1d9">18:48    |    6.7%</text>
 <text font-family="Calibri" x="67" y="151.5" font-size="10" text-anchor="end" fill="#c9d1d9">CSV</text>
-<rect x="75" y="142.5" width="5.1598879332400935" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="86.1598879332401" y="151.5" font-size="9" fill="#c9d1d9">05:42    |    2.1%</text>
-      <text font-family="Calibri" x="132.5" y="186.5" font-size="12" text-anchor="middle" fill="#c9d1d9"><tspan font-weight="bold">Total:</tspan> 261 hrs 56 mins</text>
+<rect x="75" y="142.5" width="4.987629835599155" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="85.98762983559915" y="151.5" font-size="9" fill="#c9d1d9">05:42    |    2.0%</text>
+      <text font-family="Calibri" x="132.5" y="186.5" font-size="12" text-anchor="middle" fill="#c9d1d9"><tspan font-weight="bold">Total:</tspan> 266 hrs 20 mins</text>
       </g>
 </svg>
