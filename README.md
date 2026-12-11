@@ -8,7 +8,7 @@ Spanish (native) · English (fluent) · Polish (basic)
 
 ### Projects
 
-- **[REMEVI](https://remevi.org)**: website for the Registro Mexicano Vitivinícola. Design and development, through Colegio de Matemáticas Bourbaki, 2026.
+- **[REMEVI](https://remevi.org)**: website for the Registro Mexicano Vitivinícola. Design and development, through [Colegio de Matemáticas Bourbaki](https://www.colegio-bourbaki.com), 2026.
 - **[Warsaw restaurant reviews](https://github.com/mateoseasc/Warsaw_Restaurant_Reviews)**: text mining of 5,200 Google Maps reviews of 52 Polish restaurants: what diners praise and complain about beyond the star rating. Python, spaCy, sentence-transformers, BERTopic.
 - **[Search algorithms on the Mexico City Metro](https://github.com/mateoseasc/Comparison-of-Search-Algorithms)**: BFS, Dijkstra and A* implemented from scratch and compared on the real metro network.
 - **[University of Warsaw labs](https://github.com/mateoseasc/University-of-Warsaw-Semester)**: deep neural networks in PyTorch: ResNet, U-Net, adversarial attacks.
