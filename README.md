@@ -1,4 +1,4 @@
-## Mateo Serrato
+## Mateo Serrato Ascencio
 
 AI Engineering student at Universidad Iberoamericana León (2023–2027), on exchange at the University of Warsaw (2026–2027).
 
