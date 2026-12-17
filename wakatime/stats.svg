@@ -423,8 +423,8 @@
 <rect x="75" y="70.5" width="79.75629499602036" height="12" fill="#58a6ff" rx="2" ry="2" />
 <text font-family="Calibri" x="160.75629499602036" y="79.5" font-size="9" fill="#c9d1d9">97:01    |    32.9%</text>
 <text font-family="Calibri" x="67" y="103.5" font-size="10" text-anchor="end" fill="#c9d1d9">Other</text>
-<rect x="75" y="94.5" width="26.258971911521805" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="107.2589719115218" y="103.5" font-size="9" fill="#c9d1d9">31:56    |    10.8%</text>
+<rect x="75" y="94.5" width="26.260798238716635" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="107.26079823871663" y="103.5" font-size="9" fill="#c9d1d9">31:56    |    10.8%</text>
 <text font-family="Calibri" x="67" y="127.5" font-size="10" text-anchor="end" fill="#c9d1d9">Markdown</text>
 <rect x="75" y="118.5" width="17.064444563300125" height="12" fill="#58a6ff" rx="2" ry="2" />
 <text font-family="Calibri" x="98.06444456330013" y="127.5" font-size="9" fill="#c9d1d9">20:45    |    7.0%</text>
