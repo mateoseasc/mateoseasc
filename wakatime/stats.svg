@@ -20,7 +20,7 @@
     </g>
   <g transform="translate(0, 56) scale(1)">
         <text x="40" y="18" font-size="14" fill="#c9d1d9" font-family="Calibri" font-weight="bold">
-        This year, my most productive month was April
+        This year, my most productive month was December
       </text>
       <g transform="translate(40, 50)">
         <text x="12" y="-6" font-size="10" fill="#c9d1d9" font-family="Calibri">Jan</text>
@@ -401,7 +401,7 @@
 <rect x="612" y="0" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.10" stroke="#c9d1d9" stroke-width="0.5" />
 <rect x="612" y="12" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.44" stroke="#c9d1d9" stroke-width="0.5" />
 <rect x="612" y="24" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.37" stroke="#c9d1d9" stroke-width="0.5" />
-<rect x="612" y="36" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.10" stroke="#c9d1d9" stroke-width="0.5" />
+<rect x="612" y="36" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.41" stroke="#c9d1d9" stroke-width="0.5" />
 <rect x="624" y="48" width="10" height="10" rx="2" ry="2" fill="#58a6ff" fill-opacity="0.10" stroke="#c9d1d9" stroke-width="0.5" />
 
         <text x="491" y="98" font-size="10" fill="#c9d1d9" font-family="Calibri">Less</text>
@@ -418,19 +418,19 @@
         <text font-family="Calibri" x="132.5" y="22.5" font-size="12" text-anchor="middle" fill="#c9d1d9" font-weight="bold">I mostly code in Python</text>
       <text font-family="Calibri" x="67" y="55.5" font-size="10" text-anchor="end" fill="#c9d1d9">Python</text>
 <rect x="75" y="46.5" width="115" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="196" y="55.5" font-size="9" fill="#c9d1d9">146:03    |    48.1%</text>
+<text font-family="Calibri" x="196" y="55.5" font-size="9" fill="#c9d1d9">147:44    |    48.4%</text>
 <text font-family="Calibri" x="67" y="79.5" font-size="10" text-anchor="end" fill="#c9d1d9">TypeScript</text>
-<rect x="75" y="70.5" width="76.38744757288946" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="157.38744757288947" y="79.5" font-size="9" fill="#c9d1d9">97:01    |    31.9%</text>
+<rect x="75" y="70.5" width="75.52025988776346" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="156.52025988776347" y="79.5" font-size="9" fill="#c9d1d9">97:01    |    31.8%</text>
 <text font-family="Calibri" x="67" y="103.5" font-size="10" text-anchor="end" fill="#c9d1d9">Other</text>
-<rect x="75" y="94.5" width="25.72383950961172" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="106.72383950961172" y="103.5" font-size="9" fill="#c9d1d9">32:40    |    10.8%</text>
+<rect x="75" y="94.5" width="25.431809895510444" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="106.43180989551044" y="103.5" font-size="9" fill="#c9d1d9">32:40    |    10.7%</text>
 <text font-family="Calibri" x="67" y="127.5" font-size="10" text-anchor="end" fill="#c9d1d9">Markdown</text>
-<rect x="75" y="118.5" width="17.579545403392355" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="98.57954540339236" y="127.5" font-size="9" fill="#c9d1d9">22:19    |    7.3%</text>
+<rect x="75" y="118.5" width="17.379973801403846" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="98.37997380140385" y="127.5" font-size="9" fill="#c9d1d9">22:19    |    7.3%</text>
 <text font-family="Calibri" x="67" y="151.5" font-size="10" text-anchor="end" fill="#c9d1d9">CSV</text>
-<rect x="75" y="142.5" width="4.498954078893582" height="12" fill="#58a6ff" rx="2" ry="2" />
-<text font-family="Calibri" x="85.49895407889358" y="151.5" font-size="9" fill="#c9d1d9">05:42    |    1.9%</text>
-      <text font-family="Calibri" x="132.5" y="186.5" font-size="12" text-anchor="middle" fill="#c9d1d9"><tspan font-weight="bold">Total:</tspan> 290 hrs 31 mins</text>
+<rect x="75" y="142.5" width="4.447879750622028" height="12" fill="#58a6ff" rx="2" ry="2" />
+<text font-family="Calibri" x="85.44787975062202" y="151.5" font-size="9" fill="#c9d1d9">05:42    |    1.9%</text>
+      <text font-family="Calibri" x="132.5" y="186.5" font-size="12" text-anchor="middle" fill="#c9d1d9"><tspan font-weight="bold">Total:</tspan> 292 hrs 38 mins</text>
       </g>
 </svg>
